@@ -132,7 +132,7 @@ I'm **Muhammad Umair Shad**, a **Full Stack & Mobile Software Engineer** based i
 <h3 align="center">🏆 GitHub Achievements & Trophies</h3>
 
 <div align="center">
-  <img src="https://github-trophies.vercel.app/?username=umaair-shad&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=12&margin-h=12" width="92%" alt="GitHub Trophies"/>
+  <img src="https://github-trophies.vercel.app/?username=umaair-shad&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6&margin-w=15&margin-h=15" width="100%" alt="GitHub Trophies"/>
 </div>
 
 ---
@@ -141,7 +141,7 @@ I'm **Muhammad Umair Shad**, a **Full Stack & Mobile Software Engineer** based i
 
 <div align="center">
 
-<table width="96%">
+<table width="100%">
   <tr>
     <td width="48%" align="center">
       <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=umaair-shad&theme=tokyonight" width="100%" alt="Most Commit Language"/>
@@ -154,7 +154,7 @@ I'm **Muhammad Umair Shad**, a **Full Stack & Mobile Software Engineer** based i
   </tr>
 </table>
 
-<img src="https://streak-stats.demolab.com?user=umaair-shad&theme=tokyonight&hide_border=true&date_format=Y" width="76%" alt="GitHub Contribution Streak"/>
+<img src="https://streak-stats.demolab.com?user=umaair-shad&theme=tokyonight&hide_border=true&date_format=Y" width="100%" alt="GitHub Contribution Streak"/>
 
 </div>
 
@@ -164,14 +164,14 @@ I'm **Muhammad Umair Shad**, a **Full Stack & Mobile Software Engineer** based i
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=umaair-shad&theme=tokyo-night&hide_border=true&area=true" width="96%" alt="GitHub Activity Graph"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=umaair-shad&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="GitHub Activity Graph"/>
 
 <br/>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/umaair-shad/umaair-shad/output/github-contribution-grid-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/umaair-shad/umaair-shad/output/github-contribution-grid-snake.svg" />
-  <img alt="GitHub Contribution Snake Animation" src="https://raw.githubusercontent.com/umaair-shad/umaair-shad/output/github-contribution-grid-snake.svg" width="96%" />
+  <img alt="GitHub Contribution Snake Animation" src="https://raw.githubusercontent.com/umaair-shad/umaair-shad/output/github-contribution-grid-snake.svg" width="100%" />
 </picture>
 
 </div>
