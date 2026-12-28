@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:1E293B&height=210&section=header&text=Muhammad%20Umair%20Shad&fontSize=40&fontColor=F8FAFC&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Software%20Engineer%20%7C%20MERN%20%E2%80%A2%20Next.js%20%E2%80%A2%20NestJS%20%E2%80%A2%20Cloud&descAlignY=60&descSize=17&descColor=38BDF8" width="100%" alt="Muhammad Umair Shad — Full Stack Software Engineer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,28:4F46E5,55:9333EA,80:EC4899,100:06B6D4&height=220&section=header&text=Muhammad%20Umair%20Shad&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Software%20Engineer%20%E2%80%A2%20MERN%20%E2%80%A2%20Next.js%20%E2%80%A2%20NestJS%20%E2%80%A2%20Cloud&descAlignY=60&descSize=17&descColor=FDE047" width="100%" alt="Muhammad Umair Shad — Full Stack Software Engineer"/>
 
 <a href="https://www.umairshad.online/">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=720&lines=Full+Stack+Software+Engineer+%E2%80%A2+Lahore%2C+Pakistan+%2F+Remote;Architecting+Scalable+SaaS%2C+CRM+%26+Real-Time+Systems;React+%E2%80%A2+Next.js+%E2%80%A2+Node.js+%E2%80%A2+Nest.js+%E2%80%A2+PostgreSQL+%E2%80%A2+MongoDB;From+Data+Modeling+%26+Typed+APIs+to+Production+Cloud+Deployments" alt="Typing introduction"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=2600&pause=800&color=F472B6&background=00000000&center=true&vCenter=true&width=760&height=50&lines=Full+Stack+Software+Engineer+%E2%80%A2+Lahore%2C+Pakistan+%2F+Remote;Architecting+Scalable+SaaS%2C+CRM+%26+Real-Time+Systems;React+%E2%80%A2+Next.js+%E2%80%A2+Node.js+%E2%80%A2+Nest.js+%E2%80%A2+PostgreSQL+%E2%80%A2+MongoDB;From+Data+Modeling+%26+Typed+APIs+to+Production+Cloud+Deployments" alt="Typing introduction"/>
 </a>
 
 <br/>
@@ -228,6 +228,6 @@ I'm always open to discussing **full-stack engineering roles, SaaS/CRM architect
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:1E293B&height=100&section=footer" width="100%" alt="Footer banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,28:4F46E5,55:9333EA,80:EC4899,100:06B6D4&height=110&section=footer" width="100%" alt="Footer banner"/>
 
 </div>
