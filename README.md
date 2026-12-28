@@ -1,31 +1,16 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=wave&color=0369A1&height=220&section=header&text=Muhammad%20Umair%20Shad&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20%7C%20Mobile%20Engineer%20%E2%80%A2%20MERN%20%E2%80%A2%20Next.js%20%E2%80%A2%20React%20Native%20%E2%80%A2%20Flutter&descAlignY=60&descSize=16" width="100%" alt="Muhammad Umair Shad — Full Stack & Mobile Software Engineer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0369A1&height=200&section=header&text=Muhammad%20Umair%20Shad&fontSize=40&fontColor=FFFFFF&animation=fadeIn&fontAlignY=32&desc=Full%20Stack%20%7C%20Mobile%20Engineer%20%E2%80%A2%20MERN%20%E2%80%A2%20Next.js%20%E2%80%A2%20React%20Native%20%E2%80%A2%20Flutter&descAlignY=52&descSize=16" width="100%" alt="Muhammad Umair Shad — Full Stack & Mobile Software Engineer"/>
 
 <a href="https://www.umairshad.online/">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=2600&pause=800&color=F472B6&background=00000000&center=true&vCenter=true&width=780&height=50&lines=Full+Stack+%26+Mobile+Engineer+%E2%80%A2+Lahore%2C+Pakistan+%2F+Remote;Web+%26+Mobile+Apps+with+React%2C+Next.js%2C+React+Native+%26+Flutter;Architecting+Scalable+SaaS%2C+CRM+%26+Real-Time+Systems;Node.js+%E2%80%A2+Nest.js+%E2%80%A2+PostgreSQL+%E2%80%A2+MongoDB+%E2%80%A2+Docker+%E2%80%A2+AWS" alt="Typing introduction"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=19&duration=2600&pause=800&color=F472B6&background=00000000&center=true&vCenter=true&width=680&height=40&lines=Full+Stack+%26+Mobile+Engineer+%E2%80%A2+Lahore%2C+Pakistan+%2F+Remote;Web+%26+Mobile+Apps+with+React%2C+Next.js%2C+React+Native+%26+Flutter;Architecting+Scalable+SaaS%2C+CRM+%26+Real-Time+Systems;Node.js+%E2%80%A2+Nest.js+%E2%80%A2+PostgreSQL+%E2%80%A2+MongoDB+%E2%80%A2+Docker+%E2%80%A2+AWS" alt="Typing introduction"/>
 </a>
-
-<br/>
 
 **I build web & mobile products people love to use — engineered for scale, maintainability, and speed.**
 
-<br/>
-
-<a href="https://www.umairshad.online/">
-  <img src="https://img.shields.io/badge/Portfolio-umairshad.online-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
-</a>
-<a href="https://pk.linkedin.com/in/umair-shad">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-<a href="https://github.com/umaair-shad">
-  <img src="https://img.shields.io/badge/GitHub-umaair--shad-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-</a>
-<a href="mailto:muhammadumairshad22@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Let's%20Talk-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-</a>
-
-<br/><br/>
+<p align="center">
+  <a href="https://www.umairshad.online/"><img src="https://img.shields.io/badge/Portfolio-umairshad.online-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>&nbsp;<a href="https://pk.linkedin.com/in/umair-shad"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>&nbsp;<a href="https://github.com/umaair-shad"><img src="https://img.shields.io/badge/GitHub-umaair--shad-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>&nbsp;<a href="mailto:muhammadumairshad22@gmail.com"><img src="https://img.shields.io/badge/Email-Let's%20Talk-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+</p>
 
 <img src="https://komarev.com/ghpvc/?username=umaair-shad&label=PROFILE%20VIEWS&color=0EA5E9&style=for-the-badge" alt="Profile views"/>
 
@@ -201,6 +186,6 @@ I'm always open to discussing **full-stack engineering roles, SaaS/CRM architect
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=wave&color=0369A1&height=110&section=footer" width="100%" alt="Footer banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0369A1&height=110&section=footer" width="100%" alt="Footer banner"/>
 
 </div>
