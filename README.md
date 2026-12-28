@@ -145,23 +145,10 @@ I'm **Muhammad Umair Shad**, a **Full Stack & Mobile Software Engineer** based i
 
 <table width="96%">
   <tr>
-    <td width="50%" align="center">
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=umaair-shad&theme=tokyonight" width="100%" alt="Stats Card"/>
-    </td>
-    <td width="50%" align="center">
+    <td width="48%" align="center">
       <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=umaair-shad&theme=tokyonight" width="100%" alt="Most Commit Language"/>
     </td>
-  </tr>
-</table>
-
-<table width="96%">
-  <tr>
-    <td width="56%" align="center">
-      <a href="https://github.com/umaair-shad">
-        <img src="https://github-readme-stats-salesp07.vercel.app/api?username=umaair-shad&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" width="100%" alt="Umair's GitHub Stats"/>
-      </a>
-    </td>
-    <td width="44%" align="center">
+    <td width="52%" align="center">
       <a href="https://github.com/umaair-shad">
         <img src="https://github-readme-stats-salesp07.vercel.app/api/top-langs/?username=umaair-shad&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" width="100%" alt="Top Languages"/>
       </a>
