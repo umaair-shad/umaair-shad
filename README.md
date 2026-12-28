@@ -141,8 +141,6 @@ I'm **Muhammad Umair Shad**, a **Full Stack & Mobile Software Engineer** based i
 
 <div align="center">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=umaair-shad&theme=tokyonight" width="96%" alt="GitHub Profile Summary"/>
-
 <table width="96%">
   <tr>
     <td width="48%" align="center">
