@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0369A1&height=220&section=header&text=Muhammad%20Umair%20Shad&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20%26%20Mobile%20Engineer%20%E2%80%A2%20MERN%20%E2%80%A2%20Next.js%20%E2%80%A2%20React%20Native%20%E2%80%A2%20Flutter&descAlignY=60&descSize=16&descColor=E0F2FE" width="100%" alt="Muhammad Umair Shad — Full Stack & Mobile Software Engineer"/>
+<img src="https://capsule-render.vercel.app/api?type=wave&color=0369A1&height=220&section=header&text=Muhammad%20Umair%20Shad&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20%26%20Mobile%20Engineer%20%E2%80%A2%20MERN%20%E2%80%A2%20Next.js%20%E2%80%A2%20React%20Native%20%E2%80%A2%20Flutter&descAlignY=60&descSize=16" width="100%" alt="Muhammad Umair Shad — Full Stack & Mobile Software Engineer"/>
 
 <a href="https://www.umairshad.online/">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=2600&pause=800&color=F472B6&background=00000000&center=true&vCenter=true&width=780&height=50&lines=Full+Stack+%26+Mobile+Engineer+%E2%80%A2+Lahore%2C+Pakistan+%2F+Remote;Web+%26+Mobile+Apps+with+React%2C+Next.js%2C+React+Native+%26+Flutter;Architecting+Scalable+SaaS%2C+CRM+%26+Real-Time+Systems;Node.js+%E2%80%A2+Nest.js+%E2%80%A2+PostgreSQL+%E2%80%A2+MongoDB+%E2%80%A2+Docker+%E2%80%A2+AWS" alt="Typing introduction"/>
@@ -201,6 +201,6 @@ I'm always open to discussing **full-stack engineering roles, SaaS/CRM architect
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0369A1&height=110&section=footer" width="100%" alt="Footer banner"/>
+<img src="https://capsule-render.vercel.app/api?type=wave&color=0369A1&height=110&section=footer" width="100%" alt="Footer banner"/>
 
 </div>
