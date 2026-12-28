@@ -129,21 +129,21 @@ I'm **Muhammad Umair Shad**, a **Full Stack & Mobile Software Engineer** based i
 
 ---
 
-## 🏆 GitHub Achievements & Trophies
+<h3 align="center">🏆 GitHub Achievements & Trophies</h3>
 
 <div align="center">
-  <img src="https://github-trophies.vercel.app/?username=umaair-shad&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" width="100%" alt="GitHub Trophies"/>
+  <img src="https://github-trophies.vercel.app/?username=umaair-shad&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=12&margin-h=12" width="92%" alt="GitHub Trophies"/>
 </div>
 
 ---
 
-## 📊 GitHub Analytics & Engineering Metrics
+<h3 align="center">📊 GitHub Analytics & Engineering Metrics</h3>
 
 <div align="center">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=umaair-shad&theme=tokyonight" width="100%" alt="GitHub Profile Summary"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=umaair-shad&theme=tokyonight" width="96%" alt="GitHub Profile Summary"/>
 
-<table width="100%">
+<table width="96%">
   <tr>
     <td width="50%" align="center">
       <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=umaair-shad&theme=tokyonight" width="100%" alt="Stats Card"/>
@@ -154,7 +154,7 @@ I'm **Muhammad Umair Shad**, a **Full Stack & Mobile Software Engineer** based i
   </tr>
 </table>
 
-<table width="100%">
+<table width="96%">
   <tr>
     <td width="56%" align="center">
       <a href="https://github.com/umaair-shad">
@@ -169,21 +169,21 @@ I'm **Muhammad Umair Shad**, a **Full Stack & Mobile Software Engineer** based i
   </tr>
 </table>
 
-<img src="https://streak-stats.demolab.com?user=umaair-shad&theme=tokyonight&hide_border=true" width="100%" alt="GitHub Contribution Streak"/>
+<img src="https://streak-stats.demolab.com?user=umaair-shad&theme=tokyonight&hide_border=true" width="76%" alt="GitHub Contribution Streak"/>
 
 </div>
 
 ---
 
-## 📈 Contribution Activity
+<h3 align="center">📈 Contribution Activity</h3>
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=umaair-shad&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="GitHub Activity Graph"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=umaair-shad&theme=tokyo-night&hide_border=true&area=true" width="96%" alt="GitHub Activity Graph"/>
 
 <br/>
 
-<img src="https://raw.githubusercontent.com/umaair-shad/umaair-shad/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub Contribution Snake Animation"/>
+<img src="https://raw.githubusercontent.com/umaair-shad/umaair-shad/output/github-contribution-grid-snake-dark.svg" width="96%" alt="GitHub Contribution Snake Animation"/>
 
 </div>
 
