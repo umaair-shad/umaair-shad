@@ -113,7 +113,7 @@ I'm **Muhammad Umair Shad**, a **Full Stack & Mobile Software Engineer** based i
 
 ---
 
-<h3 align="center">🏆 GitHub Achievements & Trophies</h3>
+## 🏆 GitHub Achievements & Trophies
 
 <div align="center">
   <img src="https://github-trophies.vercel.app/?username=umaair-shad&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6&margin-w=15&margin-h=15" width="100%" alt="GitHub Trophies"/>
@@ -121,30 +121,20 @@ I'm **Muhammad Umair Shad**, a **Full Stack & Mobile Software Engineer** based i
 
 ---
 
-<h3 align="center">📊 GitHub Analytics & Engineering Metrics</h3>
+## 📊 GitHub Analytics & Engineering Metrics
 
-<div align="center">
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=umaair-shad&theme=tokyonight" width="49%" alt="Top Languages by Commit"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=umaair-shad&theme=tokyonight" width="49%" alt="Top Languages by Repo"/>
+</p>
 
-<table width="100%">
-  <tr>
-    <td width="48%" align="center">
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=umaair-shad&theme=tokyonight" width="100%" alt="Most Commit Language"/>
-    </td>
-    <td width="52%" align="center">
-      <a href="https://github.com/umaair-shad">
-        <img src="https://github-readme-stats-salesp07.vercel.app/api/top-langs/?username=umaair-shad&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" width="100%" alt="Top Languages"/>
-      </a>
-    </td>
-  </tr>
-</table>
-
-<img src="https://streak-stats.demolab.com?user=umaair-shad&theme=tokyonight&hide_border=true&date_format=Y" width="100%" alt="GitHub Contribution Streak"/>
-
-</div>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=umaair-shad&theme=tokyonight&hide_border=true&date_format=Y" width="62%" alt="GitHub Contribution Streak"/>
+</p>
 
 ---
 
-<h3 align="center">📈 Contribution Activity</h3>
+## 📈 Contribution Activity
 
 <div align="center">
 
