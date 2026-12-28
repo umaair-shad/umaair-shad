@@ -102,26 +102,26 @@ I'm **Muhammad Umair Shad**, a **Full Stack & Mobile Software Engineer** based i
 
 ## 💼 Professional Experience
 
-### **MERN Stack Developer — ArhamSoft Pvt. Ltd.**
+### <img src="https://www.google.com/s2/favicons?domain=arhamsoft.com&sz=64" width="24" height="24" align="absmiddle" alt="ArhamSoft"/> &nbsp;**MERN Stack Developer — ArhamSoft Pvt. Ltd.**
 `April 2026 – August 2026`
 - Developed end-to-end full-stack features using **React, Next.js, Node.js, Express, Nest.js, MongoDB & PostgreSQL**.
 - Architected and integrated **RESTful APIs** with responsive, reusable React component systems.
 - Designed **MongoDB** schemas and database operations to deliver production-ready features across frontend and backend layers.
 
-### **MERN Stack Developer — Fairchance For CRM**
+### <img src="https://www.google.com/s2/favicons?domain=fairchanceforcrm.com&sz=64" width="24" height="24" align="absmiddle" alt="Fairchance For CRM"/> &nbsp;**MERN Stack Developer — Fairchance For CRM**
 `February 2025 – March 2026`
 - Engineered core **CRM platform** modules (comparable to Zoho CRM) including **pipelines, open activities, list views, Kanban boards, analytical charts & user management**.
 - Implemented **role-based authentication (RBAC)** and session management using **cookies and Express sessions**.
 - Built real-time communication with **Socket.io** supporting **live messaging, online presence, read receipts, media sharing & voice messaging**.
 - Designed **REST APIs** and **MongoDB** data models with **Node.js & Express**, paired with complex **React** workflows.
 
-### **MERN Stack Developer — Magma3c Pvt. Ltd.**
+### <img src="https://ui-avatars.com/api/?name=M3&background=0D9488&color=fff&size=48&rounded=true&bold=true" width="24" height="24" align="absmiddle" alt="Magma3c"/> &nbsp;**MERN Stack Developer — Magma3c Pvt. Ltd.**
 `May 2024 – July 2024`
 - Built full-stack web applications using **React, Tailwind CSS, Node.js, Express & MongoDB** focused on responsive UI and API-driven workflows.
 - Designed **MongoDB** data models, REST endpoints, and reusable component libraries.
 - Integrated **Cloudinary** for scalable image and media management pipelines.
 
-### **Full Stack Developer — Bclix Tech Pvt. Ltd.**
+### <img src="https://www.google.com/s2/favicons?domain=bclix.tech&sz=64" width="24" height="24" align="absmiddle" alt="Bclix Tech"/> &nbsp;**Full Stack Developer — Bclix Tech Pvt. Ltd.**
 `March 2023 – April 2024`
 - Developed and maintained production full-stack applications using **PHP, MySQL, JavaScript, HTML, CSS & Bootstrap**.
 - Implemented asynchronous UI flows using **AJAX & Fetch API** and integrated **Shopify APIs** and third-party services via **cURL**.
