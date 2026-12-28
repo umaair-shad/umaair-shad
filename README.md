@@ -45,25 +45,6 @@ I'm **Muhammad Umair Shad**, a **Full Stack Software Engineer** based in **Lahor
 | 🗄️ **Database Engineering** | Schema design, query optimization & ORM modeling across **MongoDB, PostgreSQL & MySQL** |
 | ☁️ **Cloud & DevOps** | Production containerization and automated delivery via **Docker, AWS, Linux & GitHub Actions CI/CD** |
 
-```ts
-// engineer.ts
-const engineer = {
-  name: "Muhammad Umair Shad",
-  role: "Full Stack Software Engineer",
-  base: "Lahore, Pakistan • Remote Worldwide",
-  availability: true,
-  coreStack: ["React.js", "Next.js", "React Native", "Node.js", "Nest.js", "MongoDB", "PostgreSQL"],
-  principles: [
-    "Scalable product architecture",
-    "Clean, typed APIs",
-    "Real-time systems",
-    "Maintainable code beyond day one",
-  ],
-  workflow: ["Discover", "Plan", "Design", "Build", "Test", "Deploy"],
-  ship: () => "product-ready",
-};
-```
-
 ---
 
 ## 🧰 Complete Tech Stack
