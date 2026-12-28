@@ -170,7 +170,11 @@ I'm **Muhammad Umair Shad**, a **Full Stack & Mobile Software Engineer** based i
 
 <br/>
 
-<img src="https://raw.githubusercontent.com/umaair-shad/umaair-shad/output/github-contribution-grid-snake-dark.svg" width="96%" alt="GitHub Contribution Snake Animation"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/umaair-shad/umaair-shad/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/umaair-shad/umaair-shad/output/github-contribution-grid-snake.svg" />
+  <img alt="GitHub Contribution Snake Animation" src="https://raw.githubusercontent.com/umaair-shad/umaair-shad/output/github-contribution-grid-snake.svg" width="96%" />
+</picture>
 
 </div>
 
