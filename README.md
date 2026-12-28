@@ -1,14 +1,14 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0369A1&height=220&section=header&text=Muhammad%20Umair%20Shad&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Software%20Engineer%20%E2%80%A2%20MERN%20%E2%80%A2%20Next.js%20%E2%80%A2%20NestJS%20%E2%80%A2%20Cloud&descAlignY=60&descSize=17&descColor=E0F2FE" width="100%" alt="Muhammad Umair Shad — Full Stack Software Engineer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0369A1&height=220&section=header&text=Muhammad%20Umair%20Shad&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20%26%20Mobile%20Engineer%20%E2%80%A2%20MERN%20%E2%80%A2%20Next.js%20%E2%80%A2%20React%20Native%20%E2%80%A2%20Flutter&descAlignY=60&descSize=16&descColor=E0F2FE" width="100%" alt="Muhammad Umair Shad — Full Stack & Mobile Software Engineer"/>
 
 <a href="https://www.umairshad.online/">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=2600&pause=800&color=F472B6&background=00000000&center=true&vCenter=true&width=760&height=50&lines=Full+Stack+Software+Engineer+%E2%80%A2+Lahore%2C+Pakistan+%2F+Remote;Architecting+Scalable+SaaS%2C+CRM+%26+Real-Time+Systems;React+%E2%80%A2+Next.js+%E2%80%A2+Node.js+%E2%80%A2+Nest.js+%E2%80%A2+PostgreSQL+%E2%80%A2+MongoDB;From+Data+Modeling+%26+Typed+APIs+to+Production+Cloud+Deployments" alt="Typing introduction"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=2600&pause=800&color=F472B6&background=00000000&center=true&vCenter=true&width=780&height=50&lines=Full+Stack+%26+Mobile+Engineer+%E2%80%A2+Lahore%2C+Pakistan+%2F+Remote;Web+%26+Mobile+Apps+with+React%2C+Next.js%2C+React+Native+%26+Flutter;Architecting+Scalable+SaaS%2C+CRM+%26+Real-Time+Systems;Node.js+%E2%80%A2+Nest.js+%E2%80%A2+PostgreSQL+%E2%80%A2+MongoDB+%E2%80%A2+Docker+%E2%80%A2+AWS" alt="Typing introduction"/>
 </a>
 
 <br/>
 
-**I build web products people love to use — engineered for scale, maintainability, and speed.**
+**I build web & mobile products people love to use — engineered for scale, maintainability, and speed.**
 
 <br/>
 
@@ -35,15 +35,7 @@
 
 ## 👨‍💻 Engineering Profile
 
-I'm **Muhammad Umair Shad**, a **Full Stack Software Engineer** based in **Lahore, Pakistan** (available for remote opportunities worldwide). I specialize in building end-to-end digital products—from database architecture and clean, typed backend APIs to real-time collaboration layers and responsive user interfaces.
-
-| Focus Area | What I Deliver |
-| :--- | :--- |
-| 🏗️ **Full Stack Architecture** | End-to-end web & mobile products using **React, Next.js, React Native, Node.js, Nest.js & Express** |
-| 📊 **SaaS & CRM Platforms** | Multi-user workflows, Kanban boards, pipelines, analytics dashboards & role-based access control |
-| ⚡ **Real-Time Systems** | Low-latency WebSockets & **Socket.io** messaging, online presence, typing indicators & read receipts |
-| 🗄️ **Database Engineering** | Schema design, query optimization & ORM modeling across **MongoDB, PostgreSQL & MySQL** |
-| ☁️ **Cloud & DevOps** | Production containerization and automated delivery via **Docker, AWS, Linux & GitHub Actions CI/CD** |
+I'm **Muhammad Umair Shad**, a **Full Stack & Mobile Software Engineer** based in **Lahore, Pakistan** (available for remote opportunities worldwide). I build end-to-end web and cross-platform mobile applications—from database architecture and clean, typed backend APIs to real-time collaboration layers and responsive user interfaces across **React, Next.js, React Native, Flutter, Node.js, NestJS, MongoDB, and PostgreSQL**.
 
 ---
 
@@ -54,6 +46,8 @@ I'm **Muhammad Umair Shad**, a **Full Stack Software Engineer** based in **Lahor
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="42" height="42" alt="React.js" title="React.js"/>&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" width="42" height="42" alt="Next.js" title="Next.js"/>&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="42" height="42" alt="React Native" title="React Native"/>&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flutter/flutter-original.svg" width="42" height="42" alt="Flutter" title="Flutter"/>&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dart/dart-original.svg" width="42" height="42" alt="Dart" title="Dart"/>&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="42" height="42" alt="TypeScript" title="TypeScript"/>&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="42" height="42" alt="JavaScript" title="JavaScript"/>&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="42" height="42" alt="HTML5" title="HTML5"/>&nbsp;&nbsp;
@@ -64,7 +58,7 @@ I'm **Muhammad Umair Shad**, a **Full Stack Software Engineer** based in **Lahor
   <img src="https://cdn.simpleicons.org/framer/0055FF" width="40" height="40" alt="Framer Motion" title="Framer Motion"/>
 </p>
 
-`React.js` • `Next.js` • `React Native` • `TypeScript` • `JavaScript` • `HTML5` • `CSS3` • `Tailwind CSS` • `Bootstrap` • `Redux` • `Zustand` • `Framer Motion`
+`React.js` • `Next.js` • `React Native` • `Flutter` • `Dart` • `TypeScript` • `JavaScript` • `HTML5` • `CSS3` • `Tailwind CSS` • `Bootstrap` • `Redux` • `Zustand` • `Framer Motion`
 
 ### ⚙️ Backend, APIs & Real-Time
 <p align="left">
