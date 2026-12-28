@@ -156,7 +156,7 @@ I'm **Muhammad Umair Shad**, a **Full Stack & Mobile Software Engineer** based i
   </tr>
 </table>
 
-<img src="https://streak-stats.demolab.com?user=umaair-shad&theme=tokyonight&hide_border=true" width="76%" alt="GitHub Contribution Streak"/>
+<img src="https://streak-stats.demolab.com?user=umaair-shad&theme=tokyonight&hide_border=true&date_format=Y" width="76%" alt="GitHub Contribution Streak"/>
 
 </div>
 
