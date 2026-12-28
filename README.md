@@ -131,25 +131,6 @@ I'm **Muhammad Umair Shad**, a **Full Stack & Mobile Software Engineer** based i
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=umaair-shad&theme=tokyonight&hide_border=true&date_format=Y" width="62%" alt="GitHub Contribution Streak"/>
 </p>
-
----
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=umaair-shad&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="GitHub Activity Graph"/>
-
-<br/>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/umaair-shad/umaair-shad/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/umaair-shad/umaair-shad/output/github-contribution-grid-snake.svg" />
-  <img alt="GitHub Contribution Snake Animation" src="https://raw.githubusercontent.com/umaair-shad/umaair-shad/output/github-contribution-grid-snake.svg" width="100%" />
-</picture>
-
-</div>
-
 ---
 
 ## 🤝 Let's Build Something Meaningful
